@@ -191,25 +191,11 @@
       color: var(--on-surface);
     }
 
-    .pill-badge.grape {
-      background: var(--pastel-grape);
-    }
-
-    .pill-badge.sky {
-      background: var(--pastel-sky);
-    }
-
-    .pill-badge.mint {
-      background: var(--pastel-mint);
-    }
-
-    .pill-badge.peach {
-      background: var(--pastel-peach);
-    }
-
-    .pill-badge.lemon {
-      background: var(--pastel-lemon);
-    }
+    .pill-badge.grape { background: var(--pastel-grape); }
+    .pill-badge.sky { background: var(--pastel-sky); }
+    .pill-badge.mint { background: var(--pastel-mint); }
+    .pill-badge.peach { background: var(--pastel-peach); }
+    .pill-badge.lemon { background: var(--pastel-lemon); }
 
     .display-title {
       font-family: var(--font-headline);
@@ -554,13 +540,8 @@
       color: var(--on-surface);
     }
 
-    .day-head.is-today {
-      background: var(--pastel-pink);
-    }
-
-    .day-head.is-holiday {
-      background: var(--pastel-lemon);
-    }
+    .day-head.is-today { background: var(--pastel-pink); }
+    .day-head.is-holiday { background: var(--pastel-lemon); }
 
     .period-rail {
       background: var(--surface-container);
@@ -620,9 +601,7 @@
       transform: var(--lift);
     }
 
-    .slot-btn.is-dimmed {
-      opacity: 0.28;
-    }
+    .slot-btn.is-dimmed { opacity: 0.28; }
 
     .slot-btn.cat-event { background: var(--pastel-pink); border-color: var(--pastel-pink-border); }
     .slot-btn.cat-craft { background: var(--pastel-peach); border-color: var(--pastel-peach-border); }
@@ -695,7 +674,7 @@
       text-align: center;
     }
 
-    /* Mobile Schedule View (Hidden on desktop, clean day cards on small viewports) */
+    /* Mobile Schedule View */
     .mobile-day-list {
       display: none;
       gap: var(--space-md);
@@ -749,7 +728,7 @@
       color: var(--on-surface);
     }
 
-    /* Sticky Detail Inspector (Desktop Right Column & Mobile Responsive Sheet) */
+    /* Sticky Detail Inspector */
     .inspector-column {
       position: sticky;
       top: var(--space-lg);
@@ -878,19 +857,9 @@
                   box-shadow var(--dur-short) var(--ease-out);
     }
 
-    .btn-pill:hover {
-      transform: var(--pop-scale);
-    }
-
-    .btn-pill:active {
-      transform: scale(0.97);
-    }
-
-    .btn-pill:disabled {
-      opacity: 0.45;
-      cursor: not-allowed;
-      transform: none;
-    }
+    .btn-pill:hover { transform: var(--pop-scale); }
+    .btn-pill:active { transform: scale(0.97); }
+    .btn-pill:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
 
     .btn-primary {
       background: var(--primary);
@@ -1030,9 +999,7 @@
       flex-shrink: 0;
     }
 
-    .step-num.grape {
-      background: var(--secondary);
-    }
+    .step-num.grape { background: var(--secondary); }
 
     .memo-box {
       display: grid;
@@ -1062,9 +1029,7 @@
       min-height: 1.2em;
     }
 
-    .sheet-backdrop {
-      display: none;
-    }
+    .sheet-backdrop { display: none; }
 
     .footer-note {
       text-align: center;
@@ -1114,13 +1079,8 @@
     }
 
     @media (max-width: 720px) {
-      .poster-grid {
-        display: none;
-      }
-
-      .mobile-day-list {
-        display: grid;
-      }
+      .poster-grid { display: none; }
+      .mobile-day-list { display: grid; }
     }
 
     @media (max-width: 640px) {
@@ -1136,9 +1096,7 @@
         border-radius: var(--rounded);
       }
 
-      .toolbar-card {
-        padding: var(--space-md);
-      }
+      .toolbar-card { padding: var(--space-md); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1351,7 +1309,8 @@
           <h2 class="guide-title">우리 반 <em>졸업영상</em> 제출 안내</h2>
         </div>
         <p class="hero-subtitle">
-          완성된 영상은 <strong>1월 5일(화) 2교시</strong>에 전 학급이 함께 시청합니다! 마감 시간(12월 31일 18시)을 꼭 지켜 주세요. <a href="https://padlet.com/snuhappiness/3-s0265cnd4p3vk4wk26d4">바로가기(클릭)</a>
+          완성된 영상은 <strong>1월 5일(화) 2교시</strong>에 전 학급이 함께 시청합니다! 마감 시간(12월 31일 18시)을 꼭 지켜 주세요.
+          <a href="https://padlet.com/snuhappiness/3-s0265cnd4p3vk4wk26d4" target="_blank" rel="noopener noreferrer">바로가기(클릭)</a>
         </p>
         <div class="info-steps">
           <div class="info-step">
@@ -1606,7 +1565,7 @@
         location: `각 반 교실`,
         locType: `교실`,
         summary: `축제 후 오후 5교시에는 다시 우리 반 교실에서 치어리딩 안무를 다듬습니다.`,
-        supplies: ['치어리딩 음원', `개인 물`],
+        supplies: [`치어리딩 음원`, `개인 물`],
         precautions: [`책상·의자 정리 후 안전 확보, 층간 소음 및 부상 주의!`]
       },
       {
@@ -1933,7 +1892,7 @@
         locType: `교실`,
         flag: `필수수칙`,
         critical: true,
-        summary: `게임 전 내 태블릿 자료를 먼저 백업하고, QR코드로 <옥정 타워 점프> 개인전·학급 대항전에 참여한 뒤 규정에 맞춰 완전 반납합니다!<a href="https://boke-t.github.io/okjeong-jump/">게임하러 가기(클릭)</a>',
+        summary: `게임 전 내 태블릿 자료를 먼저 백업하고, QR코드로 <옥정 타워 점프> 개인전·학급 대항전에 참여한 뒤 규정에 맞춰 완전 반납합니다! <a href="https://boke-t.github.io/okjeong-jump/" target="_blank" rel="noopener noreferrer">게임하러 가기(클릭)</a>`,
         supplies: [`학교 태블릿 PC`, `충전선/보관함 확인`],
         precautions: [
           `[STEP 1] 게임 전 태블릿 속 개인 사진·졸업영상 등 자료를 먼저 백업하세요! (태블릿 초기화 절대 금지!)`,
